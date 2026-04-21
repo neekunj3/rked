@@ -1,0 +1,60 @@
+/* App-level overrides — component specifics not coverable by utilities */
+
+/* Hero card mascot overflow effect */
+.hero-card {
+  position: relative;
+  overflow: visible;
+}
+
+.mascot-wrap {
+  position: relative;
+  z-index: 10;
+}
+
+/* Decorative ambient blobs behind hero card */
+.hero-blob-1 {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(79,195,247,0.18) 0%, transparent 70%);
+  top: -80px;
+  right: -60px;
+  pointer-events: none;
+  z-index: 0;
+}
+.hero-blob-2 {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,112,67,0.10) 0%, transparent 70%);
+  bottom: -60px;
+  left: -80px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Mascot image — overlaps card top edge */
+.mascot-img {
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  border-radius: 1.25rem;
+  object-fit: cover;
+  display: block;
+  filter: drop-shadow(0 24px 40px rgba(28,27,27,0.15));
+}
+
+/* Scroll-in animation */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-up {
+  animation: fadeUp 0.6s ease both;
+}
+.fade-up-delay-1 { animation-delay: 0.1s; }
+.fade-up-delay-2 { animation-delay: 0.2s; }
+.fade-up-delay-3 { animation-delay: 0.3s; }
+.fade-up-delay-4 { animation-delay: 0.4s; }
